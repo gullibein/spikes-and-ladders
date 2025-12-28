@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.instantdb.com)",
+      "Bash(npx tsc:*)",
+      "Bash(./node_modules/.bin/tsc:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm install)",
+      "Bash(cat:*)",
+      "Bash(npm view:*)",
+      "Bash(npm run dev:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell -Command \"(Get-Content ''C:\\Users\\gja\\OneDrive - Menntaský\\Desktop\\Claude_stuff\\SpikesAndLaddersAG01\\components\\GameCanvas.tsx'').Count\")",
+      "Bash(powershell:*)",
+      "Bash(npm outdated:*)",
+      "Bash(netstat:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
